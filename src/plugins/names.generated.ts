@@ -25,6 +25,7 @@ export const PLUGINS = [
   'HaikuWarning',
   'HcaStatus',
   'HuddleMuteDetector',
+  'HuddlePopout',
   'HumanCount',
   'IgnoreTime',
   'InstalledApps',
@@ -52,6 +53,7 @@ export const PLUGINS = [
   'SlimMessageBox',
   'Snappy',
   'StreamerMode',
+  'UpVsDown',
   'UserPronouns',
   'WhoReacted',
 ] as const;
